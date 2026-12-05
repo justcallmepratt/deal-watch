@@ -20,7 +20,9 @@ Alerts:
     https://example.com/keyboard
 ```
 
-The repo has no CI workflow and no licence file yet, so there are no badges.
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+
+The repo has no CI workflow yet, so there is no build badge.
 
 > **Data notice.** `dealwatch.py` reads one local CSV of deals you give it, prints a summary and,
 > with `--out`, writes a cleaned CSV. It makes no network calls, needs no accounts, keys or email
@@ -209,4 +211,4 @@ missing an item name or date or holding an unreadable value. There is no linter 
 
 ## Licence
 
-No licence file yet.
+MIT. See [LICENSE](LICENSE).
